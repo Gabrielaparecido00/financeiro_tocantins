@@ -1,4 +1,13 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Financeiro Tocantins | V3.9</title><link rel="stylesheet" href="style.css?v=3.9"></head><body>
-<section id="login" class="login"><form id="loginForm" class="panel"><div class="brand">FIN<span>ANCEIRO</span></div><h1>Acesso ao sistema</h1><p>Controle financeiro empresarial</p><label>E-mail<input type="email" id="email" required autocomplete="username"></label><label>Senha<input type="password" id="password" required autocomplete="current-password"></label><button class="primary">Entrar</button><button type="button" id="demo" class="secondary">Experimentar demonstração local</button><p id="loginMsg" role="alert"></p></form></section>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Financeiro Tocantins | V3.12</title><link rel="stylesheet" href="style.css?v=3.10"></head><body>
+<section id="login" class="login"><form id="loginForm" class="panel"><div class="brand">FIN<span>ANCEIRO</span></div><h1>Acesso ao sistema</h1><p>Controle financeiro empresarial · V3.12</p><label>E-mail<input type="email" id="email" required autocomplete="username"></label><label>Senha<input type="password" id="password" required autocomplete="current-password"></label><button class="primary">Entrar</button><button type="button" id="demo" class="secondary">Experimentar demonstração local</button><p id="loginMsg" role="alert" aria-live="polite">Carregando sistema V3.12…</p></form></section>
 <div id="app" hidden><aside><div class="brand">FIN<span>ANCEIRO</span></div><small>GESTÃO EMPRESARIAL</small><nav id="nav"></nav><div class="identity"><span id="identity"></span><button id="logout" class="secondary">Sair</button></div></aside><main><header><div><small id="today"></small><h1 id="pageTitle"></h1></div><button id="newEntry" class="primary">+ Novo lançamento</button></header><div id="notice" role="status"></div><section id="content"></section></main></div>
-<dialog id="modal"><div class="modalhead"><h2 id="modalTitle"></h2><button id="closeModal" type="button" class="secondary">Fechar ×</button></div><div id="modalContent"></div></dialog><script type="module" src="app.js?v=3.9"></script></body></html>
+<dialog id="modal"><div class="modalhead"><h2 id="modalTitle"></h2><button id="closeModal" type="button" class="secondary">Fechar ×</button></div><div id="modalContent"></div></dialog><script type="module">
+import('./app.js?v=3.12').catch(e=>{
+  console.error('Falha ao carregar sistema',e);
+  document.getElementById('app').hidden=true;
+  document.getElementById('login').hidden=false;
+  const msg=document.getElementById('loginMsg');
+  msg.style.color='#b42318';
+  msg.textContent='Falha ao carregar app.js V3.12: '+(e.message||e)+'. Verifique a publicação no GitHub Pages.';
+});
+</script></body></html>

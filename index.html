@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Financeiro Tocantins | V3.25</title>
+<title>Financeiro Tocantins | V3.26</title>
 
 <style>
 :root{
@@ -245,7 +245,7 @@ header button{font-size:12px}
 .installment{grid-template-columns:34px 1fr 1fr}
 }
 
-/* Dashboard V3.8 */
+/* Dashboard */
 
 .metrics.dash-metrics{
 grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));
@@ -744,7 +744,7 @@ aside nav button,aside .rail-button{height:34px}
 .identity{gap:3px}
 }
 
-/* V3.25 - CSS incorporado */
+/* V3.26 - CSS incorporado */
 
 #app:not([hidden]){grid-template-columns:60px minmax(0,1fr)}
 #app>aside{width:60px;min-width:0;max-width:60px}
@@ -929,7 +929,7 @@ font-size:12px
 
 }
 
-/* Relatorio de pagamentos - V3.25 */
+/* Relatorio de pagamentos - V3.26 */
 
 #reportForm tr.report-overdue td{
 background:#fff0ef;
@@ -960,7 +960,7 @@ white-space:normal;
 min-width:190px
 }
 
-/* V3.25 - Resumo financeiro do relatorio */
+/* Resumo financeiro do relatorio */
 
 .report-financial-summary{
 margin:12px 0 16px;
@@ -1066,7 +1066,7 @@ page-break-inside:avoid
 
 <h1>Acesso ao sistema</h1>
 
-<p>Controle financeiro empresarial · V3.25</p>
+<p>Controle financeiro empresarial · V3.26</p>
 
 <label>
 E-mail
@@ -1081,7 +1081,7 @@ Senha
 <button class="primary">Entrar</button>
 
 <p id="loginMsg" role="alert" aria-live="polite">
-Carregando sistema V3.25…
+Carregando sistema V3.26…
 </p>
 
 </form>
@@ -1193,7 +1193,7 @@ Fechar ×
 
 <script type="module">
 
-import('./app.js?v=3.25').catch(e=>{
+import('./app.js?v=3.26').catch(e=>{
 
 console.error('Falha ao carregar sistema',e);
 
@@ -1204,7 +1204,7 @@ const msg=document.getElementById('loginMsg');
 
 msg.style.color='#b42318';
 
-msg.textContent='Falha ao carregar app.js V3.25: '
+msg.textContent='Falha ao carregar app.js V3.26: '
 +(e.message||e)
 +'. Verifique a publicação no GitHub Pages.';
 
